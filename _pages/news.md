@@ -13,7 +13,7 @@ permalink: /news/
     </div>
     <div class="news-content">
       <p class="news-headline">Joining <a href="https://lightmatter.co/">Lightmatter</a> as an Embedded Laser Intern</p>
-      <p class="news-body">Working on control and stabilization of multi-wavelength laser systems for photonic computing. Based in Boston, MA.</p>
+      <p class="news-body">Working on control and stabilization of multi-wavelength laser systems for optical interconnects. Based in Boston, MA.</p>
     </div>
   </div>
 
