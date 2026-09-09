@@ -18,3 +18,5 @@ nav_order: 2
 {% bibliography %}
 
 </div>
+
+<p style="font-size: 0.8rem; opacity: 0.65; margin-top: -1rem;">† These authors contributed equally.</p>
