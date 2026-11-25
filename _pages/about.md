@@ -29,7 +29,7 @@ My research has focused on silicon nitride photonic integrated circuits, includi
 
 My work has contributed to a co-authored publication in <i>Optics Letters</i> and two conference papers at <a href='https://cleoconference.org/'>CLEO 2026</a>, including an oral presentation on wafer-scale Si₃N₄ photonic integrated circuits. I also presented my undergraduate research at NCUR 2025 and was selected for Michigan's Undergraduate Research in Quantum (MURiQ) program.
 
-This summer, I joined <a href='https://lightmatter.co/'>Lightmatter</a> as an Embedded Laser Intern, where I am working on automated characterization of multi-wavelength laser systems for optical interconnects. The experience has expanded my interest in how photonic devices interface with electronics, instrumentation, and computing systems.
+In Summer 2026, I was an Embedded Laser Intern at <a href='https://lightmatter.co/'>Lightmatter</a>, where I worked on automated characterization of multi-wavelength laser systems for optical interconnects. The experience expanded my interest in how photonic devices interface with electronics, instrumentation, and computing systems.
 
 I am broadly interested in integrated photonics and photonic device physics, particularly where device-level physics connects to larger optical and electronic systems. I plan to pursue a PhD in this area, with interests spanning optical interconnects, nonlinear and quantum photonics, and emerging photonic hardware.
 
