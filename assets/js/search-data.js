@@ -102,7 +102,7 @@ ninja.data = [{
               window.location.href = "/projects/2_project/";
             },},{id: "projects-balanced-homodyne-photodetector-pcb",
           title: 'Balanced Homodyne Photodetector PCB',
-          description: "Led the redesign of a hand-soldered balanced photodetector into low-noise surface-mount PCBs (high- and low-gain versions) for homodyne detection in quantum optics experiments, covering LTSpice simulation, EasyEDA layout, assembly, and experimental validation. Built a free-space interferometer to characterize noise and bandwidth, achieving signal-to-noise ratios of approximately 25 dB and 12 dB for the high- and low-gain detectors, respectively, at a fabrication cost of under $20 per detector compared to roughly $2,000 for a commercial equivalent.",
+          description: "Led the redesign of a hand-soldered balanced photodetector into low-noise surface-mount PCBs (high- and low-gain versions) for homodyne detection in quantum optics experiments, covering LTSpice simulation, EasyEDA layout, assembly, and experimental validation. Built a free-space interferometer to characterize noise and bandwidth, achieving signal-to-noise ratios of approximately 25 dB and 12 dB for the high- and low-gain detectors, respectively, at a fabrication cost of under USD 20 per detector, roughly 100 times less than a commercial equivalent.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
             },},{id: "projects-liquid-nitrogen-monitoring-system-esp32",
