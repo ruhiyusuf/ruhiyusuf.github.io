@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Balanced Homodyne Photodetector PCB"
-description: "Led the redesign of a hand-soldered balanced photodetector into low-noise surface-mount PCBs (high- and low-gain versions) for homodyne detection in quantum optics experiments, covering LTSpice simulation, EasyEDA layout, assembly, and experimental validation. Built a free-space interferometer to characterize noise and bandwidth, achieving signal-to-noise ratios of approximately 25 dB and 12 dB for the high- and low-gain detectors, respectively, at a fabrication cost of under $20 per detector compared to roughly $2,000 for a commercial equivalent."
+description: "Led the redesign of a hand-soldered balanced photodetector into low-noise surface-mount PCBs (high- and low-gain versions) for homodyne detection in quantum optics experiments, covering LTSpice simulation, EasyEDA layout, assembly, and experimental validation. Built a free-space interferometer to characterize noise and bandwidth, achieving signal-to-noise ratios of approximately 25 dB and 12 dB for the high- and low-gain detectors, respectively, at a fabrication cost of under USD 20 per detector, roughly 100 times less than a commercial equivalent."
 image: /assets/img/photodetector_closeup.png
 image2: /assets/img/photodetector_setup.png
 year: 2025
@@ -36,4 +36,4 @@ Led the redesign of a hand-soldered balanced photodetector into low-noise surfac
 
 ## Outcome
 
-Achieved SNRs of approximately 25 dB (high-gain) and 12 dB (low-gain), at under $20 in components per detector versus roughly $2,000 for a commercial balanced detector.
+Achieved SNRs of approximately 25 dB (high-gain) and 12 dB (low-gain), at under USD 20 in components per detector versus roughly USD 2,000 for a commercial balanced detector.
