@@ -15,7 +15,18 @@ display_categories: [research, hardware, software]
 {% for project in sorted_projects %}
   <div class="proj-item {% if project.img_side == 'right' %}image-right{% elsif project.img_side == 'left' %}image-left{% endif %}">
     {% if project.image %}
-      <div class="proj-thumb-row{% if project.img_stack %} stacked{% endif %}{% if project.img_nocrop %} no-crop{% endif %}">
+      {% if project.img_carousel and project.image2 %}
+        <div class="proj-thumb-row proj-carousel" style="width: {{ project.img_size | default: 180 }}px;">
+          <div class="proj-carousel-track">
+            <img class="active" src="{{ project.image | relative_url }}" alt="{{ project.title }}">
+            <img src="{{ project.image2 | relative_url }}" alt="{{ project.title }} second image">
+          </div>
+          <button type="button" class="proj-carousel-btn prev" aria-label="Previous image">&#8249;</button>
+          <button type="button" class="proj-carousel-btn next" aria-label="Next image">&#8250;</button>
+          <div class="proj-carousel-dots"><span class="active"></span><span></span></div>
+        </div>
+      {% else %}
+      <div class="proj-thumb-row{% if project.img_stack %} stacked{% endif %}">
         <img
           src="{{ project.image | relative_url }}"
           alt="{{ project.title }}"
@@ -29,6 +40,7 @@ display_categories: [research, hardware, software]
           >
         {% endif %}
       </div>
+      {% endif %}
     {% endif %}
     <div class="proj-info">
       <p class="proj-meta">{{ project.year }} · {{ project.category }}</p>
@@ -91,9 +103,6 @@ display_categories: [research, hardware, software]
 .proj-thumb-row.stacked {
   flex-direction: column;
 }
-.proj-thumb-row.no-crop {
-  align-items: flex-start;
-}
 .proj-thumb-row img {
   height: auto;
   border-radius: 6px;
@@ -115,7 +124,80 @@ display_categories: [research, hardware, software]
   font-size: 0.98rem;
   line-height: 1.5;
 }
+.proj-carousel {
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+.proj-carousel-track {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.6;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  background: #fff;
+  overflow: hidden;
+}
+.proj-thumb-row .proj-carousel-track img {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  max-width: none !important;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 0;
+  box-shadow: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+.proj-thumb-row .proj-carousel-track img.active {
+  opacity: 1;
+}
+.proj-carousel-btn {
+  position: absolute;
+  top: calc(50% - 0.75rem);
+  transform: translateY(-50%);
+  width: 2rem;
+  height: 2rem;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  font-size: 1.3rem;
+  line-height: 2rem;
+  padding: 0;
+  cursor: pointer;
+  opacity: 0.75;
+  transition: opacity 0.2s;
+}
+.proj-carousel-btn:hover {
+  opacity: 1;
+}
+.proj-carousel-btn.prev {
+  left: 0.5rem;
+}
+.proj-carousel-btn.next {
+  right: 0.5rem;
+}
+.proj-carousel-dots {
+  display: flex;
+  gap: 0.4rem;
+}
+.proj-carousel-dots span {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--global-divider-color);
+  cursor: pointer;
+}
+.proj-carousel-dots span.active {
+  background: var(--global-theme-color);
+}
 @media (max-width: 700px) {
+  .proj-carousel {
+    width: 100% !important;
+  }
   .proj-item,
   .proj-item.image-right,
   .proj-item.image-left {
@@ -136,3 +218,31 @@ display_categories: [research, hardware, software]
   }
 }
 </style>
+
+<script>
+  document.querySelectorAll(".proj-carousel").forEach(function (c) {
+    var imgs = c.querySelectorAll(".proj-carousel-track img");
+    var dots = c.querySelectorAll(".proj-carousel-dots span");
+    var i = 0;
+    function show(n) {
+      i = (n + imgs.length) % imgs.length;
+      imgs.forEach(function (im, k) {
+        im.classList.toggle("active", k === i);
+      });
+      dots.forEach(function (d, k) {
+        d.classList.toggle("active", k === i);
+      });
+    }
+    c.querySelector(".prev").addEventListener("click", function () {
+      show(i - 1);
+    });
+    c.querySelector(".next").addEventListener("click", function () {
+      show(i + 1);
+    });
+    dots.forEach(function (d, k) {
+      d.addEventListener("click", function () {
+        show(k);
+      });
+    });
+  });
+</script>
