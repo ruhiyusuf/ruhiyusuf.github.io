@@ -85,6 +85,11 @@ ninja.data = [{
           description: "Collaborated on the design and physical implementation of a 2-stage pipelined processor in a TSMC process. Worked on block-level datapath and top-level layout, including custom floorplanning and routing, and achieved DRC/LVS-clean chip-level integration.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/13_project/";
+            },},{id: "projects-micro-nano-device-fabrication-amp-characterization",
+          title: 'Micro/Nano Device Fabrication &amp;amp; Characterization',
+          description: "Worked through the full NMOS workflow of fabrication, simulation, and electrical testing in the Micro/Nano Device Fabrication and Characterization course. In the University of Michigan&#39;s Lurie Nanofabrication Facility cleanroom, built the gate-oxide, polysilicon, and aluminum layers of an MOS test chip using thermal oxidation, LPCVD polysilicon, aligned contact photolithography, reactive-ion and buffered-HF etching, and aluminum metallization. Modeled the NMOS process flow in Silvaco Athena, extracting junction depths, sheet resistances, and doping profiles, and characterized test chips on a probe station, measuring sheet and contact resistance, diode I–V, MOS capacitor C–V, and transistor threshold voltage.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/14_project/";
             },},{id: "projects-zero-knowledge-proof-for-image-authentication",
           title: 'Zero-Knowledge Proof for Image Authentication',
           description: "Built a Zero-Knowledge Proof-based image authentication system to verify that photo transformations (cropping, redaction) are valid without revealing the original image. Implemented ZK-SNARK circuits in Circom to encode image transformations as mathematical constraints, enabling cryptographic proof generation and verification. Developed as part of Carnegie Mellon&#39;s OurCS 2024 conference, targeting applications in photojournalism, forensic evidence, and AI-generated image detection.",
@@ -97,7 +102,7 @@ ninja.data = [{
               window.location.href = "/projects/2_project/";
             },},{id: "projects-balanced-homodyne-photodetector-pcb",
           title: 'Balanced Homodyne Photodetector PCB',
-          description: "Led the design, LTSpice simulation, EasyEDA layout, assembly, and experimental validation of a low-noise balanced photodetector for homodyne detection in quantum optics experiments. Built a free-space interferometer to characterize noise and bandwidth, achieving signal-to-noise ratios of approximately 25 dB and 12 dB for the high- and low-gain detectors, respectively, at a fabrication cost of under $20 per detector compared to roughly $2,000 for a commercial equivalent.",
+          description: "Led the redesign of a hand-soldered balanced photodetector into low-noise surface-mount PCBs (high- and low-gain versions) for homodyne detection in quantum optics experiments, covering LTSpice simulation, EasyEDA layout, assembly, and experimental validation. Built a free-space interferometer to characterize noise and bandwidth, achieving signal-to-noise ratios of approximately 25 dB and 12 dB for the high- and low-gain detectors, respectively, at a fabrication cost of under $20 per detector compared to roughly $2,000 for a commercial equivalent.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
             },},{id: "projects-liquid-nitrogen-monitoring-system-esp32",
@@ -107,7 +112,7 @@ ninja.data = [{
               window.location.href = "/projects/4_project/";
             },},{id: "projects-enhancing-soliton-microcomb-stability-with-custom-waveform-control",
           title: 'Enhancing Soliton Microcomb Stability with Custom Waveform Control',
-          description: "Developed a Red Pitaya–based waveform control system for pump-laser detuning in Si₃N₄ microring resonators. Implemented tuning strategies to reliably access and stabilize dissipative Kerr soliton states, enabling longer soliton steps and improved frequency comb stability.",
+          description: "Developed a Red Pitaya–based waveform control system for pump-laser detuning in Si₃N₄ microring resonators. Implemented tuning strategies to reliably access and stabilize dissipative Kerr soliton states, enabling the lab&#39;s first single-soliton state, along with longer soliton steps and improved frequency comb stability.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_project/";
             },},{id: "projects-driver-camera-and-retroreflective-vision-jetson-nano",
