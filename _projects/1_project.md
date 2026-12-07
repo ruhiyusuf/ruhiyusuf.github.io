@@ -6,8 +6,8 @@ image: /assets/img/zkp_overview.png
 image2: /assets/img/zkp_poster.png
 importance: 9
 img_side: left
+img_nocrop: true
 year: 2024
 category: software
-img_size: 200
-img_stack: true
+img_size: 290
 ---
