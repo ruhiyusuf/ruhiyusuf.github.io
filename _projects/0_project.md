@@ -7,7 +7,7 @@ importance: 1
 img_side: left
 year: 2026
 category: research
-img_size: 380
+img_size: 530
 short: Lightmatter
 tags: [Photonics, Control Systems]
 ---

@@ -7,7 +7,7 @@ importance: 4
 img_side: right
 year: 2026
 category: research
-img_size: 430
+img_size: 440
 short: VNA
 tags: [Measurement, Cryogenics]
 ---

@@ -98,8 +98,8 @@ display_categories: [research, hardware, software]
   object-fit: cover;
 }
 .proj-info {
-  max-width: 420px;
   flex: 1;
+  min-width: 0;
 }
 .proj-title {
   margin: 0 0 0.35rem 0;
