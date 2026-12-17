@@ -8,12 +8,33 @@ nav_order: 3
 display_categories: [research, hardware, software]
 ---
 
+<div class="proj-highlights-label">Highlights</div>
+<div class="proj-highlights">
+{% assign hl_projects = site.projects | sort: "importance" %}
+{% for project in hl_projects %}
+  {% if project.short %}
+    <button type="button" class="proj-hl" data-target="proj-{{ project.importance | append: '' | replace: '.', '-' }}" aria-label="{{ project.title }}">
+      <span class="proj-hl-circle"><img src="{{ project.image | relative_url }}" alt=""></span>
+      <span class="proj-hl-label">{{ project.short }}</span>
+    </button>
+  {% endif %}
+{% endfor %}
+</div>
+
+<div class="proj-filters">
+  <button type="button" class="proj-chip active" data-filter="all">All<span>{{ site.projects | size }}</span></button>
+  {% for cat in page.display_categories %}
+    {% assign cat_count = site.projects | where: "category", cat | size %}
+    <button type="button" class="proj-chip" data-filter="{{ cat }}">{{ cat | capitalize }}<span>{{ cat_count }}</span></button>
+  {% endfor %}
+</div>
+
 <div class="projects">
 
 {% assign sorted_projects = site.projects | sort: "importance" %}
 
 {% for project in sorted_projects %}
-  <div class="proj-item {% if project.img_side == 'right' %}image-right{% elsif project.img_side == 'left' %}image-left{% endif %}">
+  <div class="proj-item {% if project.img_side == 'right' %}image-right{% elsif project.img_side == 'left' %}image-left{% endif %}" id="proj-{{ project.importance | append: '' | replace: '.', '-' }}" data-category="{{ project.category }}">
     {% if project.image %}
       {% if project.img_carousel and project.image2 %}
         <div class="proj-thumb-row proj-carousel" style="width: {{ project.img_size | default: 180 }}px;">
@@ -194,6 +215,89 @@ display_categories: [research, hardware, software]
 .proj-carousel-dots span.active {
   background: var(--global-theme-color);
 }
+.proj-highlights-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--global-text-color-light);
+  margin: 1.5rem 0 0.6rem 0;
+}
+.proj-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+.proj-hl {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  width: 5.5rem;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: var(--global-text-color);
+}
+.proj-hl-circle {
+  width: 4.75rem;
+  height: 4.75rem;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid var(--global-divider-color);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.proj-hl:hover .proj-hl-circle,
+.proj-hl:focus-visible .proj-hl-circle {
+  transform: scale(1.07);
+  border-color: var(--global-theme-color);
+}
+.proj-hl-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.proj-hl-label {
+  font-size: 0.8rem;
+  line-height: 1.3;
+  text-align: center;
+  color: var(--global-text-color-light);
+}
+.proj-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.proj-chip {
+  font-size: 0.9rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--global-divider-color);
+  background: transparent;
+  color: var(--global-text-color-light);
+  cursor: pointer;
+}
+.proj-chip span {
+  margin-left: 0.4rem;
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+.proj-chip.active {
+  background: var(--global-theme-color);
+  border-color: var(--global-theme-color);
+  color: #fff;
+}
+.proj-item.is-hidden {
+  display: none;
+}
+.proj-item.proj-flash {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 6px;
+  border-radius: 6px;
+}
 @media (max-width: 700px) {
   .proj-carousel {
     width: 100% !important;
@@ -245,4 +349,38 @@ display_categories: [research, hardware, software]
       });
     });
   });
+</script>
+
+<script>
+  (function () {
+    var chips = document.querySelectorAll(".proj-chip");
+    var items = document.querySelectorAll(".proj-item");
+    function setFilter(f) {
+      chips.forEach(function (c) {
+        c.classList.toggle("active", c.getAttribute("data-filter") === f);
+      });
+      items.forEach(function (it) {
+        var show = f === "all" || it.getAttribute("data-category") === f;
+        it.classList.toggle("is-hidden", !show);
+        it.classList.remove("proj-flash");
+      });
+    }
+    chips.forEach(function (c) {
+      c.addEventListener("click", function () {
+        setFilter(c.getAttribute("data-filter"));
+      });
+    });
+    document.querySelectorAll(".proj-hl").forEach(function (b) {
+      b.addEventListener("click", function () {
+        setFilter("all");
+        var t = document.getElementById(b.getAttribute("data-target"));
+        if (!t) return;
+        t.classList.add("proj-flash");
+        t.scrollIntoView({ behavior: "smooth", block: "center" });
+        setTimeout(function () {
+          t.classList.remove("proj-flash");
+        }, 2500);
+      });
+    });
+  })();
 </script>
