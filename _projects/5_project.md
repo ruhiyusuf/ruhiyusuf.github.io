@@ -6,6 +6,8 @@ image: /assets/img/soliton.png
 importance: 3
 img_side: left
 year: 2025
-category: research
+categories: [photonics, instrumentation]
+setting: "Quantum Engineering Lab"
+featured: true
 img_size: 460
 ---

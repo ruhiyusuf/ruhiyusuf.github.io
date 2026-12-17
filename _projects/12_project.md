@@ -6,7 +6,8 @@ image: /assets/img/pic_setup.jpeg
 importance: 2
 img_side: right
 year: 2026
-category: research
+categories: [photonics]
+setting: "Quantum Engineering Lab"
 img_size: 510
 short: PIC
 tags: [Photonics, Measurement]

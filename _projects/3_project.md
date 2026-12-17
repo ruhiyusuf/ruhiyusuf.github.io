@@ -7,7 +7,8 @@ image2: /assets/img/photodetector_setup.png
 year: 2025
 importance: 6
 img_side: right
-category: research
+categories: [photonics, instrumentation]
+setting: "Quantum Engineering Lab"
 img_size: 290
 ---
 

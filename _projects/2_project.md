@@ -6,7 +6,8 @@ image: assets/img/qae.png
 importance: 8
 img_side: right
 year: 2025
-category: software
+categories: [electronics]
+setting: "IEEE ISIT 2025 Quantum Hackathon"
 giscus_comments: true
 img_size: 530
 ---

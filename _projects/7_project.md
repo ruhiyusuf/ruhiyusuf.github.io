@@ -5,7 +5,7 @@ description: Collaboratively built a computer vision system to recognize physica
 image: assets/img/chess.png
 importance: 10
 img_side: right
-category: software
+categories: [electronics]
 related_publications: true
 year: 2023
 img_size: 250

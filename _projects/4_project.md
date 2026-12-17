@@ -7,6 +7,7 @@ image2: /assets/img/dewar.png
 year: 2025
 importance: 11
 img_side: left
-category: hardware
+categories: [electronics]
+setting: "Quantum Engineering Lab"
 img_size: 290
 ---

@@ -6,7 +6,7 @@ image: /assets/img/vlsi_layout.png
 importance: 7
 img_side: left
 year: 2026
-category: hardware
+categories: [electronics]
 img_size: 230
 short: VLSI
 tags: [VLSI, Circuits]

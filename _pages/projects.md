@@ -5,7 +5,12 @@ permalink: /projects/
 description: A selection of research and engineering projects.
 nav: true
 nav_order: 3
-display_categories: [research, hardware, software]
+display_categories: [photonics, fabrication, instrumentation, electronics]
+category_labels:
+  photonics: Photonics
+  fabrication: Fabrication
+  instrumentation: Instrumentation & Control
+  electronics: Electronics & Computing
 ---
 
 <div class="proj-highlights-label">Highlights</div>
@@ -24,8 +29,8 @@ display_categories: [research, hardware, software]
 <div class="proj-filters">
   <button type="button" class="proj-chip active" data-filter="all">All<span>{{ site.projects | size }}</span></button>
   {% for cat in page.display_categories %}
-    {% assign cat_count = site.projects | where: "category", cat | size %}
-    <button type="button" class="proj-chip" data-filter="{{ cat }}">{{ cat | capitalize }}<span>{{ cat_count }}</span></button>
+    {% assign cat_count = site.projects | where_exp: "p", "p.categories contains cat" | size %}
+    <button type="button" class="proj-chip" data-filter="{{ cat }}">{{ page.category_labels[cat] }}<span>{{ cat_count }}</span></button>
   {% endfor %}
 </div>
 
@@ -34,7 +39,7 @@ display_categories: [research, hardware, software]
 {% assign sorted_projects = site.projects | sort: "importance" %}
 
 {% for project in sorted_projects %}
-  <div class="proj-item {% if project.img_side == 'right' %}image-right{% elsif project.img_side == 'left' %}image-left{% endif %}" id="proj-{{ project.importance | append: '' | replace: '.', '-' }}" data-category="{{ project.category }}">
+  <div class="proj-item {% if project.img_side == 'right' %}image-right{% elsif project.img_side == 'left' %}image-left{% endif %}" id="proj-{{ project.importance | append: '' | replace: '.', '-' }}" data-category="{{ project.categories | join: ' ' }}">
     {% if project.image %}
       {% if project.img_carousel and project.image2 %}
         <div class="proj-thumb-row proj-carousel" style="width: {{ project.img_size | default: 180 }}px;">
@@ -64,7 +69,7 @@ display_categories: [research, hardware, software]
       {% endif %}
     {% endif %}
     <div class="proj-info">
-      <p class="proj-meta">{{ project.year }} · {{ project.category }}</p>
+      <p class="proj-meta">{{ project.year }}{% if project.setting %} · {{ project.setting }}{% endif %}</p>
       <h3 class="proj-title">{{ project.title }}</h3>
       <p class="proj-desc">{{ project.description }}</p>
     </div>
@@ -360,7 +365,7 @@ display_categories: [research, hardware, software]
         c.classList.toggle("active", c.getAttribute("data-filter") === f);
       });
       items.forEach(function (it) {
-        var show = f === "all" || it.getAttribute("data-category") === f;
+        var show = f === "all" || (" " + it.getAttribute("data-category") + " ").indexOf(" " + f + " ") !== -1;
         it.classList.toggle("is-hidden", !show);
         it.classList.remove("proj-flash");
       });

@@ -5,7 +5,7 @@ description: Developed a C++ and GStreamer-based dual-camera vision system with 
 image: assets/img/nano.jpg
 importance: 13
 img_side: left
-category: hardware
+categories: [electronics]
 year: 2023
 img_size: 530
 ---

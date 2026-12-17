@@ -8,6 +8,6 @@ importance: 9
 img_side: left
 img_carousel: true
 year: 2024
-category: software
+categories: [electronics]
 img_size: 520
 ---

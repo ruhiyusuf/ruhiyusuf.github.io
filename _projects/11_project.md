@@ -6,7 +6,8 @@ image: /assets/img/vna_gui.png
 importance: 4
 img_side: right
 year: 2026
-category: research
+categories: [instrumentation]
+setting: "Quantum Engineering Lab"
 img_size: 440
 tags: [Measurement, Cryogenics]
 ---

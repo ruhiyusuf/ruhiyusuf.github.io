@@ -5,7 +5,8 @@ description: Collaboratively integrated real-time heart-rate sensing with Unity 
 image: assets/img/vr.png
 importance: 12
 img_side: right
-category: hardware
+categories: [electronics]
+setting: "Santa Clara University BioInnovation Lab"
 year: 2023
 img_size: 480
 ---

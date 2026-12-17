@@ -7,7 +7,8 @@ image2: /assets/img/cryo_cad.png
 importance: 5
 img_side: left
 year: 2026
-category: research
+categories: [instrumentation]
+setting: "Quantum Engineering Lab"
 img_size: 260
 short: Cryo
 ---

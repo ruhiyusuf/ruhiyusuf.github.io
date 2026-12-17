@@ -7,7 +7,9 @@ image2: /assets/img/cleanroom_oxide_wafers.jpeg
 importance: 6.5
 img_side: left
 year: 2026
-category: hardware
+categories: [fabrication]
+setting: "Lurie Nanofabrication Facility · EECS 423"
+featured: true
 img_size: 290
 short: Cleanroom
 tags: [Fabrication, Cleanroom]
