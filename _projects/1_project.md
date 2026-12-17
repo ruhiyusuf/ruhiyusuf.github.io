@@ -9,5 +9,6 @@ img_side: left
 img_carousel: true
 year: 2024
 categories: [electronics]
+setting: "OURCS Conference"
 img_size: 520
 ---

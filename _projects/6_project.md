@@ -6,6 +6,7 @@ image: assets/img/nano.jpg
 importance: 13
 img_side: left
 categories: [electronics]
+setting: "Independent project"
 year: 2023
 img_size: 530
 ---

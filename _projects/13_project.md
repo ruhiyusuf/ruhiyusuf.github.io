@@ -7,6 +7,7 @@ importance: 7
 img_side: left
 year: 2026
 categories: [electronics]
+setting: "EECS 427"
 img_size: 230
 short: VLSI
 tags: [VLSI, Circuits]

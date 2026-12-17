@@ -6,6 +6,7 @@ image: assets/img/arm.jpeg
 importance: 14
 img_side: right
 categories: [electronics]
+setting: "Independent project"
 giscus_comments: true
 year: 2023
 img_size: 400

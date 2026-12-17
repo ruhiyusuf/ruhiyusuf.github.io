@@ -6,6 +6,7 @@ image: assets/img/chess.png
 importance: 10
 img_side: right
 categories: [electronics]
+setting: "Independent project"
 related_publications: true
 year: 2023
 img_size: 250
