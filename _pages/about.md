@@ -29,7 +29,7 @@ My research has focused on silicon nitride photonic integrated circuits, includi
 
 My work has contributed to a co-authored publication in <i>Optics Letters</i> and two conference papers at <a href='https://cleoconference.org/'>CLEO 2026</a>, including an oral presentation on wafer-scale Si₃N₄ photonic integrated circuits. I also presented my undergraduate research at NCUR 2025 and was selected for Michigan's Undergraduate Research in Quantum (MURiQ) program.
 
-In Summer 2026, I was an Embedded Laser Intern at <a href='https://lightmatter.co/'>Lightmatter</a>, where I worked on automated characterization of multi-wavelength laser systems for optical interconnects. The experience expanded my interest in how photonic devices interface with electronics, instrumentation, and computing systems.
+In Summer 2026, I was an Embedded Laser Intern at <a href='https://lightmatter.co/'>Lightmatter</a>, where I worked on automated characterization and control of multi-wavelength laser systems for optical interconnects. The experience expanded my interest in how photonic devices interface with electronics, instrumentation, and computing systems.
 
 I am broadly interested in integrated photonics and photonic device physics, particularly where device-level physics connects to larger optical and electronic systems. I plan to pursue a PhD in this area, with interests spanning optical interconnects, nonlinear and quantum photonics, and emerging photonic hardware.
 
@@ -48,6 +48,7 @@ I am broadly interested in integrated photonics and photonic device physics, par
             <h3 class="project-title">{{ project.title }}</h3>
           </div>
         </div>
+        <p class="project-blurb">{{ project.description | strip_html | truncatewords: 18 }}</p>
       {% else %}
         <div class="project-placeholder">
           <h3 class="project-title">{{ project.title }}</h3>
@@ -106,6 +107,15 @@ I am broadly interested in integrated photonics and photonic device physics, par
   background: linear-gradient(to top, rgba(0,0,0,0.75), rgba(0,0,0,0.05));
   backdrop-filter: blur(4px);
   border-radius: 0 0 12px 12px;
+}
+
+/* Short description under image */
+.project-blurb {
+  margin: 0;
+  padding: 0.7rem 0.9rem 0.9rem;
+  color: #d8d8d8;
+  font-size: 0.8rem;
+  line-height: 1.4;
 }
 
 /* Title text */

@@ -6,4 +6,4 @@ inline: false
 related_posts: false
 ---
 
-Joining [Lightmatter](https://lightmatter.co/) as an Embedded Laser Intern this summer, working on control and stabilization of multi-wavelength laser systems for photonic computing.
+Spent the summer at [Lightmatter](https://lightmatter.co/) as an Embedded Laser Intern, working on automated characterization and control of multi-wavelength laser systems for optical interconnects.
