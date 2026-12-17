@@ -9,6 +9,6 @@ img_side: left
 img_carousel: true
 year: 2024
 categories: [electronics]
-setting: "OURCS Conference"
+setting: "OURCS, Carnegie Mellon University"
 img_size: 520
 ---
