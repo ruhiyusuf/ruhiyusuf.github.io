@@ -4,12 +4,15 @@
   {% endif %}
 {% endcapture %}
 
+{% assign footer_contents = footer_contents | strip %}
 {% if site.footer_fixed %}
+  {% if footer_contents != '' %}
   <footer class="fixed-bottom" role="contentinfo">
     <div class="container mt-0">
       {{ footer_contents }}
     </div>
   </footer>
+  {% endif %}
 {% else %}
   <footer class="sticky-bottom mt-5" role="contentinfo">
     {% if site.newsletter.enabled %}

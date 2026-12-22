@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Lightmatter
-date: 2026-05-30
+date: 2026-08-28
 inline: false
 related_posts: false
 ---

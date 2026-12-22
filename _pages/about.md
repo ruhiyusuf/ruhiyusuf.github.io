@@ -40,10 +40,10 @@ I am broadly interested in integrated photonics and photonic device physics, par
 <div class="selected-projects-grid">
   {% assign featured_projects = site.projects | where: "featured", true | sort: "importance" %}
   {% for project in featured_projects %}
-    <a href="{{ '/projects/' | relative_url }}" class="project-card">
+    <a href="{{ '/projects/' | relative_url }}#proj-{{ project.importance | append: '' | replace: '.', '-' }}" class="project-card">
       {% if project.image %}
         <div class="project-image">
-          <img src="{{ project.image | relative_url }}" alt="{{ project.title }}">
+          <img src="{{ project.image | replace: '.jpeg', '-800.webp' | replace: '.jpg', '-800.webp' | replace: '.png', '-800.webp' | relative_url }}" onerror="this.onerror=null;this.src='{{ project.image | relative_url }}'" alt="{{ project.title }}">
           <div class="project-overlay">
             <h3 class="project-title">{{ project.title }}</h3>
           </div>
@@ -126,12 +126,11 @@ I am broadly interested in integrated photonics and photonic device physics, par
   text-align: left;
 }
 .projects-link a {
-  color: #0077cc;
+  color: var(--global-theme-color);
   text-decoration: none;
   transition: color 0.2s ease;
 }
 .projects-link a:hover {
-  color: #005fa3;
   text-decoration: underline;
 }
 </style>

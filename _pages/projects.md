@@ -19,7 +19,7 @@ category_labels:
 {% for project in hl_projects %}
   {% if project.short %}
     <button type="button" class="proj-hl" data-target="proj-{{ project.importance | append: '' | replace: '.', '-' }}" aria-label="{{ project.title }}">
-      <span class="proj-hl-circle"><img src="{{ project.image | relative_url }}" alt=""></span>
+      <span class="proj-hl-circle"><img src="{{ project.image | replace: '.jpeg', '-480.webp' | replace: '.jpg', '-480.webp' | replace: '.png', '-480.webp' | relative_url }}" onerror="this.onerror=null;this.src='{{ project.image | relative_url }}'" alt=""></span>
       <span class="proj-hl-label">{{ project.short }}</span>
     </button>
   {% endif %}
@@ -44,8 +44,8 @@ category_labels:
       {% if project.img_carousel and project.image2 %}
         <div class="proj-thumb-row proj-carousel" style="width: {{ project.img_size | default: 180 }}px;">
           <div class="proj-carousel-track">
-            <img class="active" src="{{ project.image | relative_url }}" alt="{{ project.title }}">
-            <img src="{{ project.image2 | relative_url }}" alt="{{ project.title }} second image">
+            <img class="active" src="{{ project.image | replace: '.jpeg', '-1400.webp' | replace: '.jpg', '-1400.webp' | replace: '.png', '-1400.webp' | relative_url }}" onerror="this.onerror=null;this.src='{{ project.image | relative_url }}'" alt="{{ project.title }}">
+            <img src="{{ project.image2 | replace: '.jpeg', '-1400.webp' | replace: '.jpg', '-1400.webp' | replace: '.png', '-1400.webp' | relative_url }}" onerror="this.onerror=null;this.src='{{ project.image2 | relative_url }}'" alt="{{ project.title }} second image">
           </div>
           <button type="button" class="proj-carousel-btn prev" aria-label="Previous image">&#8249;</button>
           <button type="button" class="proj-carousel-btn next" aria-label="Next image">&#8250;</button>
@@ -54,13 +54,13 @@ category_labels:
       {% else %}
       <div class="proj-thumb-row{% if project.img_stack %} stacked{% endif %}">
         <img
-          src="{{ project.image | relative_url }}"
+          src="{% if project.img_original %}{{ project.image | relative_url }}{% else %}{{ project.image | replace: '.jpeg', '-1400.webp' | replace: '.jpg', '-1400.webp' | replace: '.png', '-1400.webp' | relative_url }}{% endif %}" onerror="this.onerror=null;this.src='{{ project.image | relative_url }}'"
           alt="{{ project.title }}"
           style="width: {{ project.img_size | default: 180 }}px;"
         >
         {% if project.image2 %}
           <img
-            src="{{ project.image2 | relative_url }}"
+            src="{{ project.image2 | replace: '.jpeg', '-1400.webp' | replace: '.jpg', '-1400.webp' | replace: '.png', '-1400.webp' | relative_url }}" onerror="this.onerror=null;this.src='{{ project.image2 | relative_url }}'"
             alt="{{ project.title }} second image"
             style="width: {{ project.img_size | default: 180 }}px;"
           >
@@ -375,17 +375,24 @@ category_labels:
         setFilter(c.getAttribute("data-filter"));
       });
     });
+    function goTo(id, behavior) {
+      setFilter("all");
+      var t = document.getElementById(id);
+      if (!t) return;
+      t.classList.add("proj-flash");
+      t.scrollIntoView({ behavior: behavior, block: "center" });
+      setTimeout(function () {
+        t.classList.remove("proj-flash");
+      }, 2500);
+    }
     document.querySelectorAll(".proj-hl").forEach(function (b) {
       b.addEventListener("click", function () {
-        setFilter("all");
-        var t = document.getElementById(b.getAttribute("data-target"));
-        if (!t) return;
-        t.classList.add("proj-flash");
-        t.scrollIntoView({ behavior: "smooth", block: "center" });
-        setTimeout(function () {
-          t.classList.remove("proj-flash");
-        }, 2500);
+        goTo(b.getAttribute("data-target"), "smooth");
       });
+    });
+    // Links from the homepage cards (/projects/#proj-N): wait for images so the scroll lands correctly
+    window.addEventListener("load", function () {
+      if (location.hash.indexOf("#proj-") === 0) goTo(location.hash.slice(1), "auto");
     });
   })();
 </script>
