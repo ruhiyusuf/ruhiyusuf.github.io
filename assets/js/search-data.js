@@ -40,7 +40,7 @@ ninja.data = [{
               window.location.href = "/projects/0_project/";
             },},{id: "projects-cryogenic-optomechanical-mount-design-amp-integration",
           title: 'Cryogenic Optomechanical Mount Design &amp;amp; Integration',
-          description: "Collaboratively designed and simulated a ribbon-supported mounting structure for optomechanical components inside a dilution refrigerator, evaluating vibration sensitivity and thermal performance under cryogenic conditions with COMSOL and SolidWorks, and identifying design trade-offs in ribbon geometry and thermal anchoring (e.g., copper braids) for mechanical stability and efficient cooling. Coordinated with an overseas manufacturer to fabricate the part, which I will be integrating into the fridge.",
+          description: "Collaboratively designed and simulated a ribbon-supported mounting structure for optomechanical components inside a dilution refrigerator, evaluating vibration sensitivity and thermal performance under cryogenic conditions with COMSOL and SolidWorks, and identifying design trade-offs in ribbon geometry and thermal anchoring (e.g., copper braids) for mechanical stability and efficient cooling. Coordinated with an overseas manufacturer to fabricate the part; installation in the fridge is pending.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/10_project/";
             },},{id: "projects-cryogenic-measurement-automation-amp-vna-control",
@@ -55,7 +55,7 @@ ninja.data = [{
               window.location.href = "/projects/12_project/";
             },},{id: "projects-pipelined-processor-amp-compute-in-memory-sram",
           title: 'Pipelined Processor &amp;amp; Compute-in-Memory SRAM',
-          description: "Collaborated on the design and physical implementation of a 2-stage pipelined processor in a TSMC process. Worked on block-level datapath and top-level layout, including custom floorplanning and routing, and achieved DRC/LVS-clean chip-level integration.",
+          description: "Collaborated on the design and physical implementation of a 2-stage pipelined processor with compute-in-memory SRAM in a TSMC process. I focused on layout, including block-level datapath, top-level layout, and custom floorplanning and routing, and we achieved DRC/LVS-clean chip-level integration.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/13_project/";
             },},{id: "projects-micro-nano-device-fabrication-amp-characterization",
@@ -85,7 +85,7 @@ ninja.data = [{
               window.location.href = "/projects/4_project/";
             },},{id: "projects-enhancing-soliton-microcomb-stability-with-custom-waveform-control",
           title: 'Enhancing Soliton Microcomb Stability with Custom Waveform Control',
-          description: "Developed a Red Pitaya–based waveform control system for pump-laser detuning in Si₃N₄ microring resonators. Implemented tuning strategies to reliably access and stabilize dissipative Kerr soliton states, enabling the lab&#39;s first single-soliton state, along with longer soliton steps and improved frequency comb stability.",
+          description: "Solitons in Si₃N₄ microrings are hard to reach because the resonance shifts thermally as the pump laser is tuned into it. I built a Red Pitaya-based control system that generates a custom waveform for the pump-laser detuning, which helps catch the soliton step and hold there. This gave the lab its first single-soliton state, with longer soliton steps and a more stable comb.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_project/";
             },},{id: "projects-driver-camera-and-retroreflective-vision-jetson-nano",
