@@ -290,6 +290,9 @@ category_labels:
   font-size: 0.8rem;
   opacity: 0.75;
 }
+.proj-chip.active span {
+  color: inherit;
+}
 .proj-chip.active {
   background: var(--global-theme-color);
   border-color: var(--global-theme-color);

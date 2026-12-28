@@ -8,12 +8,12 @@ permalink: /news/
 
   <div class="news-item">
     <div class="news-meta">
-      <div class="news-date">2026.05</div>
+      <div class="news-date">2026.08</div>
       <span class="news-tag tag-internship">Internship</span>
     </div>
     <div class="news-content">
-      <p class="news-headline">Joining <a href="https://lightmatter.co/">Lightmatter</a> as an Embedded Laser Intern</p>
-      <p class="news-body">Working on control and stabilization of multi-wavelength laser systems for optical interconnects. Based in Boston, MA.</p>
+      <p class="news-headline">Spent the summer at <a href="https://lightmatter.co/">Lightmatter</a> as an Embedded Laser Intern</p>
+      <p class="news-body">Worked on automated characterization and control of multi-wavelength laser systems for optical interconnects. Based in Boston, MA.</p>
     </div>
   </div>
 
@@ -27,10 +27,10 @@ permalink: /news/
       <p class="news-body">Presented on wafer-scale Si₃N₄ photonic integrated circuit fabrication in Charlotte, NC.</p>
       <div class="news-images">
         <div class="news-img-wrap">
-          <img src="/assets/img/cleo2026_sign.jpeg" class="news-img" style="object-position: bottom;" alt="CLEO 2026">
+          <img src="/assets/img/cleo2026_sign-800.webp" onerror="this.onerror=null;this.src='/assets/img/cleo2026_sign.jpeg'" class="news-img" style="object-position: bottom;" alt="CLEO 2026">
         </div>
         <div class="news-img-wrap">
-          <img src="/assets/img/cleo2026_talk.png" class="news-img" alt="Presenting at CLEO 2026">
+          <img src="/assets/img/cleo2026_talk-1400.webp" onerror="this.onerror=null;this.src='/assets/img/cleo2026_talk.png'" class="news-img" alt="Presenting at CLEO 2026">
         </div>
       </div>
     </div>

@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://ece.engin.umich.edu/'>EE @ UMich</a> · Integrated Photonics · Photonic Devices · Lightmatter '26
+subtitle: <a href='https://ece.engin.umich.edu/'>EE @ UMich</a> · Integrated Photonics · Soliton Microcombs · Lightmatter '26
 
 profile:
   align: right
@@ -23,15 +23,11 @@ latest_posts:
   limit: 3
 ---
 
-I am an undergraduate researcher at the University of Michigan working across integrated photonics, nonlinear optics, and experimental quantum photonics in Prof. Zheshen Zhang's <a href='https://quantumlab.engin.umich.edu/'>Quantum Engineering Lab</a>.
+I'm an electrical engineering undergraduate at the University of Michigan, working on silicon nitride photonics in Prof. Zheshen Zhang's <a href='https://quantumlab.engin.umich.edu/'>Quantum Engineering Lab</a>. I use simulations and experiments to study how microring design affects dispersion and frequency-comb generation. I built the waveform-control system that gave our lab its first single-soliton state.
 
-My research has focused on silicon nitride photonic integrated circuits, including device characterization, nonlinear optical measurements, and the generation and stabilization of dissipative Kerr solitons in microring resonators. I have also worked on experimental hardware for quantum optics and cryogenic measurements, spanning low-noise photodetector design, optical instrumentation, and mechanical and thermal design for dilution-refrigerator experiments.
+I'm a co-author on an <i>Optics Letters</i> paper, a preprint on silicon nitride on sapphire, and two <a href='https://cleoconference.org/'>CLEO 2026</a> papers, one of which I presented as a talk on wafer-scale Si₃N₄ circuits. I also build the hardware and software around the experiments, including low-noise photodetectors and cryogenic measurement software.
 
-My work has contributed to a co-authored publication in <i>Optics Letters</i> and two conference papers at <a href='https://cleoconference.org/'>CLEO 2026</a>, including an oral presentation on wafer-scale Si₃N₄ photonic integrated circuits. I also presented my undergraduate research at NCUR 2025 and was selected for Michigan's Undergraduate Research in Quantum (MURiQ) program.
-
-In Summer 2026, I was an Embedded Laser Intern at <a href='https://lightmatter.co/'>Lightmatter</a>, where I worked on automated characterization and control of multi-wavelength laser systems for optical interconnects. The experience expanded my interest in how photonic devices interface with electronics, instrumentation, and computing systems.
-
-I am broadly interested in integrated photonics and photonic device physics, particularly where device-level physics connects to larger optical and electronic systems. I plan to pursue a PhD in this area, with interests spanning optical interconnects, nonlinear and quantum photonics, and emerging photonic hardware.
+In Summer 2026 I worked on laser characterization and control at <a href='https://lightmatter.co/'>Lightmatter</a>. I plan to apply to PhD programs in integrated and quantum photonics in Fall 2027.
 
 ---
 
