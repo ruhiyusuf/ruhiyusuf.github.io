@@ -63,6 +63,11 @@ ninja.data = [{
           description: "Worked through the full NMOS workflow of fabrication, simulation, and electrical testing in the Micro/Nano Device Fabrication and Characterization course. In the University of Michigan&#39;s Lurie Nanofabrication Facility cleanroom, built the gate-oxide, polysilicon, and aluminum layers of an MOS test chip using thermal oxidation, LPCVD polysilicon, aligned contact photolithography, reactive-ion and buffered-HF etching, and aluminum metallization. Modeled the NMOS process flow in Silvaco Athena, extracting junction depths, sheet resistances, and doping profiles, and characterized test chips on a probe station, measuring sheet and contact resistance, diode I–V, MOS capacitor C–V, and transistor threshold voltage.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/14_project/";
+            },},{id: "projects-dual-wavelength-transfer-cavity-for-laser-stabilization",
+          title: 'Dual-Wavelength Transfer Cavity for Laser Stabilization',
+          description: "Built a Fabry–Pérot transfer cavity with two teammates to stabilize 490 nm light against a 556 nm reference laser for ytterbium experiments. I coupled the 556 nm light into fiber at 67% efficiency, helped align both beams into the cavity and debug the Pound–Drever–Hall electronics, and turned our measurements into the report figures. The cavity (finesse about 520) stayed locked to the 556 nm laser for over an hour. Closing the 490 nm loop is planned once the Ti:sapphire etalon lock is running.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/15_project/";
             },},{id: "projects-zero-knowledge-proof-for-image-authentication",
           title: 'Zero-Knowledge Proof for Image Authentication',
           description: "Built a Zero-Knowledge Proof-based image authentication system to verify that photo transformations (cropping, redaction) are valid without revealing the original image. Implemented ZK-SNARK circuits in Circom to encode image transformations as mathematical constraints, enabling cryptographic proof generation and verification. Developed as part of Carnegie Mellon&#39;s OurCS 2024 conference, targeting applications in photojournalism, forensic evidence, and AI-generated image detection.",
