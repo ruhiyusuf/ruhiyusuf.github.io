@@ -6,7 +6,7 @@ image: /assets/img/photodetector_closeup.png
 img_original: true # phone photo with a rotation flag; the auto-resized version comes out sideways
 image2: /assets/img/photodetector_setup.png
 year: 2025
-importance: 6
+importance: 2.7
 img_side: right
 categories: [photonics, instrumentation]
 setting: "Quantum Engineering Lab"

@@ -5,7 +5,7 @@ description: "Worked through the full NMOS workflow of fabrication, simulation, 
 image: /assets/img/cleanroom_wetbench.jpeg
 image2: /assets/img/cleanroom_oxide_wafers.jpeg
 importance: 6.5
-img_side: left
+img_side: right
 year: 2026
 categories: [fabrication]
 setting: "Lurie Nanofabrication Facility · EECS 423"

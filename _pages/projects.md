@@ -18,8 +18,9 @@ category_labels:
 {% assign hl_projects = site.projects | sort: "importance" %}
 {% for project in hl_projects %}
   {% if project.short %}
-    <button type="button" class="proj-hl" data-target="proj-{{ project.importance | append: '' | replace: '.', '-' }}" aria-label="{{ project.title }}">
-      <span class="proj-hl-circle"><img src="{{ project.image | replace: '.jpeg', '-480.webp' | replace: '.jpg', '-480.webp' | replace: '.png', '-480.webp' | relative_url }}" onerror="this.onerror=null;this.src='{{ project.image | relative_url }}'" alt=""></span>
+    {% assign hl_image = project.short_image | default: project.image %}
+    <button type="button" class="proj-hl" data-target="proj-{{ project.importance | append: '' | replace: '.', '-' }}"{% if project.short_also %} data-also="{{ project.short_also }}"{% endif %} aria-label="{{ project.title }}">
+      <span class="proj-hl-circle"><img src="{{ hl_image | replace: '.jpeg', '-480.webp' | replace: '.jpg', '-480.webp' | replace: '.png', '-480.webp' | relative_url }}" onerror="this.onerror=null;this.src='{{ hl_image | relative_url }}'" alt=""></span>
       <span class="proj-hl-label">{{ project.short }}</span>
     </button>
   {% endif %}
@@ -42,7 +43,7 @@ category_labels:
   <div class="proj-item {% if project.img_side == 'right' %}image-right{% elsif project.img_side == 'left' %}image-left{% endif %}" id="proj-{{ project.importance | append: '' | replace: '.', '-' }}" data-category="{{ project.categories | join: ' ' }}">
     {% if project.image %}
       {% if project.img_carousel and project.image2 %}
-        <div class="proj-thumb-row proj-carousel" style="width: {{ project.img_size | default: 180 }}px;">
+        <div class="proj-thumb-row proj-carousel{% if project.img_photo_first %} photo-first{% endif %}" style="width: {{ project.img_size | default: 180 }}px;">
           <div class="proj-carousel-track">
             <img class="active" src="{{ project.image | replace: '.jpeg', '-1400.webp' | replace: '.jpg', '-1400.webp' | replace: '.png', '-1400.webp' | relative_url }}" onerror="this.onerror=null;this.src='{{ project.image | relative_url }}'" alt="{{ project.title }}">
             <img src="{{ project.image2 | replace: '.jpeg', '-1400.webp' | replace: '.jpg', '-1400.webp' | replace: '.png', '-1400.webp' | relative_url }}" onerror="this.onerror=null;this.src='{{ project.image2 | relative_url }}'" alt="{{ project.title }} second image">
@@ -72,6 +73,12 @@ category_labels:
       <p class="proj-meta">{{ project.year }}{% if project.setting %} · {{ project.setting }}{% endif %}</p>
       <h3 class="proj-title">{{ project.title }}</h3>
       <p class="proj-desc">{{ project.description }}</p>
+      {% if project.report or project.slides %}
+        <div class="proj-links">
+          {% if project.report %}<a href="{{ project.report | relative_url }}" class="btn btn-sm z-depth-0 proj-link-main" role="button" target="_blank" rel="noopener">Read the report (PDF)</a>{% endif %}
+          {% if project.slides %}<a href="{{ project.slides | relative_url }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">View slides (PDF)</a>{% endif %}
+        </div>
+      {% endif %}
     </div>
   </div>
 {% endfor %}
@@ -276,6 +283,39 @@ category_labels:
   flex-wrap: wrap;
   gap: 0.5rem;
 }
+.proj-thumb-row.photo-first .proj-carousel-track img:first-child {
+  object-fit: cover;
+}
+.proj-thumb-row.photo-first .proj-carousel-track img:not(:first-child) {
+  padding: 0.3rem 2.7rem;
+}
+.photo-first .proj-carousel-btn {
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+}
+.proj-links {
+  margin-top: 0.6rem;
+}
+.proj-links .btn {
+  color: var(--global-text-color);
+  border: 1px solid var(--global-text-color);
+  font-size: 0.88rem;
+  padding: 0.35rem 0.9rem;
+  margin: 0 0.4rem 0 0;
+}
+.proj-links .proj-link-main {
+  background: var(--global-theme-color);
+  border-color: var(--global-theme-color);
+  color: #fff;
+}
+.proj-links .proj-link-main:hover {
+  opacity: 0.85;
+  color: #fff;
+}
+.proj-links .btn:not(.proj-link-main):hover {
+  color: var(--global-theme-color);
+  border-color: var(--global-theme-color);
+}
 .proj-chip {
   font-size: 0.9rem;
   padding: 0.35rem 0.9rem;
@@ -378,19 +418,22 @@ category_labels:
         setFilter(c.getAttribute("data-filter"));
       });
     });
-    function goTo(id, behavior) {
+    function goTo(id, behavior, also) {
       setFilter("all");
       var t = document.getElementById(id);
       if (!t) return;
       t.classList.add("proj-flash");
       t.scrollIntoView({ behavior: behavior, block: "center" });
+      var t2 = also ? document.getElementById(also) : null;
+      if (t2) t2.classList.add("proj-flash");
       setTimeout(function () {
         t.classList.remove("proj-flash");
+        if (t2) t2.classList.remove("proj-flash");
       }, 2500);
     }
     document.querySelectorAll(".proj-hl").forEach(function (b) {
       b.addEventListener("click", function () {
-        goTo(b.getAttribute("data-target"), "smooth");
+        goTo(b.getAttribute("data-target"), "smooth", b.getAttribute("data-also"));
       });
     });
     // Links from the homepage cards (/projects/#proj-N): wait for images so the scroll lands correctly
