@@ -8,6 +8,17 @@ permalink: /news/
 
   <div class="news-item">
     <div class="news-meta">
+      <div class="news-date">2026.12</div>
+      <span class="news-tag tag-talk">Preprint</span>
+    </div>
+    <div class="news-content">
+      <p class="news-headline">New preprint on <a href="https://arxiv.org/abs/2612.48797">arXiv</a></p>
+      <p class="news-body">"Self-evolving AI agents acquire and transfer experimental know-how," from the Quantum Engineering Lab.</p>
+    </div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-meta">
       <div class="news-date">2026.08</div>
       <span class="news-tag tag-internship">Internship</span>
     </div>
