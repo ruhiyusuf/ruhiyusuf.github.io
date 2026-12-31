@@ -30,6 +30,17 @@ permalink: /news/
 
   <div class="news-item">
     <div class="news-meta">
+      <div class="news-date">2026.08</div>
+      <span class="news-tag tag-talk">Preprint</span>
+    </div>
+    <div class="news-content">
+      <p class="news-headline">New preprint on <a href="https://arxiv.org/abs/2608.27335">arXiv</a></p>
+      <p class="news-body">"Ultra-Low-Loss Silicon Nitride on Sapphire for Broad-Transparency Nonlinear and Quantum Photonics," from the Quantum Engineering Lab.</p>
+    </div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-meta">
       <div class="news-date">2026.05</div>
       <span class="news-tag tag-talk">Conference Talk</span>
     </div>
