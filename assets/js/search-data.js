@@ -60,7 +60,7 @@ ninja.data = [{
               window.location.href = "/projects/11_project/";
             },},{id: "projects-integrated-photonics-device-characterization",
           title: 'Integrated Photonics Device Characterization',
-          description: "Performed classical characterization of silicon nitride photonic integrated circuits, including fiber-to-chip coupling, polarization optimization, and resonance-alignment and detuning scans. Worked with bidirectional pumping setups, EDFAs, and polarization controllers to configure and stabilize optical experiments, extracting quality factors and isolating TE/TM mode structure through resonance fitting and spectral analysis, and exploring nonlinear processes including second-harmonic generation.",
+          description: "Characterize silicon nitride photonic integrated circuits, including fiber-to-chip coupling, polarization optimization, and resonance-alignment and detuning scans, using EDFAs and bidirectional pumping. Extract quality factors, integrated dispersion, and TE/TM mode structure through resonance fitting and spectral analysis, and explore nonlinear processes including second-harmonic generation. For disk resonators, where many mode families overlap, I extended our fitting code to pick out one family at a time and plot its dispersion, and I built an interactive view for correcting the code&#39;s guesses by hand. This helps us tell whether a mode is a whispering-gallery or a bouncing mode from a classical transmission measurement alone.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/12_project/";
             },},{id: "projects-pipelined-processor-amp-compute-in-memory-sram",
