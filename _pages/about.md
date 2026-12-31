@@ -23,11 +23,11 @@ latest_posts:
   limit: 3
 ---
 
-I'm an electrical engineering undergraduate at the University of Michigan, working on silicon nitride photonics in Prof. Zheshen Zhang's <a href='https://quantumlab.engin.umich.edu/'>Quantum Engineering Lab</a>. I use simulations and experiments to study how microring design affects dispersion and frequency-comb generation. I built the waveform-control system that gave our lab its first single-soliton state.
+I'm an electrical engineering undergrad at the University of Michigan, working on silicon nitride photonics in Prof. Zheshen Zhang's <a href='https://quantumlab.engin.umich.edu/'>Quantum Engineering Lab</a>. I run experiments on microring resonators, from measuring quality factors, dispersion, and mode families at low power to generating frequency combs and solitons at high power. I built the FPGA-based waveform-control system that gave our lab its first single-soliton state. I'm also working on simulations for dispersion engineering, studying how a ring's dimensions and layout change the comb states we expect to see.
 
-I'm a co-author on an <i>Optics Letters</i> paper, two preprints (one on silicon nitride on sapphire, one on AI agents that learn to run physics experiments), and two <a href='https://cleoconference.org/'>CLEO 2026</a> papers, one of which I presented as a talk on wafer-scale Si₃N₄ circuits. I also build the hardware and software around the experiments, including low-noise photodetectors and cryogenic measurement software. I was selected for Michigan's Undergraduate Research in Quantum (MURiQ) program.
+I presented our work on wafer-scale silicon nitride circuits at <a href='https://cleoconference.org/'>CLEO 2026</a>. I also build low-noise photodetectors and write software to automate measurements in the cryostat. In Summer 2026, I worked on laser characterization and control for optical interconnects at <a href='https://lightmatter.co/'>Lightmatter</a>. I was selected for Michigan's Undergraduate Research in Quantum (MURiQ) program.
 
-In Summer 2026 I worked on laser characterization and control at <a href='https://lightmatter.co/'>Lightmatter</a>. I plan to apply to PhD programs in integrated and quantum photonics in Fall 2027.
+I plan to apply to PhD programs in integrated and quantum photonics in Fall 2027.
 
 ---
 
