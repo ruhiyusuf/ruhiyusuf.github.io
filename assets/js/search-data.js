@@ -28,6 +28,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_1/";
+            },},{id: "news-silicon-nitride-on-sapphire-preprint",
+          title: 'Silicon nitride on sapphire preprint',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_4/";
             },},{id: "news-lightmatter",
           title: 'Lightmatter',
           description: "",
